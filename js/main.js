@@ -62,7 +62,7 @@ if (stage && webgl && !lowPower && "IntersectionObserver" in window) {
     if (!entry.isIntersecting) return;
     io.disconnect();
     try {
-      const { initTree } = await import("./tree.js");
+      const { initTree } = await import(new URL(stage.dataset.src || "js/tree.js", document.baseURI).href);
       initTree({
         stage,
         chapters: [...document.querySelectorAll(".chapter")],

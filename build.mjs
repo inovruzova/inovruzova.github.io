@@ -10,6 +10,7 @@
 // No dependencies: needs only Node 18+ (and Python with Pillow for step 1).
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { spawnSync } from "node:child_process";
 
 const ROOT = new URL(".", import.meta.url);
@@ -23,6 +24,10 @@ for (const py of ["python", "py", "python3"]) {
 }
 const manifestPath = new URL("assets/img/manifest.json", ROOT);
 const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, "utf8")) : {};
+
+// Content fingerprints for CSS/JS URLs, so browsers never mix a new page with old cached files.
+const ver = (p) => createHash("sha1").update(readFileSync(new URL(p, ROOT))).digest("hex").slice(0, 8);
+const V = { css: ver("css/site.css"), main: ver("js/main.js"), tree: ver("js/tree.js") };
 
 const C = JSON.parse(read("content/content.json"));
 const SHOW_PLACEHOLDERS = C.site.showPlaceholders !== false;
@@ -211,7 +216,7 @@ const journey = `
   <div class="wrap">
     ${sectionHead("Journey", "One trunk that branched as the fields changed: chess, mathematics, computer science, then research, industry and startups.", "journey")}
     <div class="journey">
-    <div class="journey__stage" aria-label="Interactive tree of milestones">
+    <div class="journey__stage" aria-label="Interactive tree of milestones" data-src="js/tree.js?v=${V.tree}">
       <button class="tree-skip anim-toggle" type="button" aria-pressed="false">Skip animation</button>
       <canvas class="tree-canvas" aria-hidden="true"></canvas>
       <div class="tree-leaves" aria-label="Milestones on the tree"></div>
@@ -464,12 +469,12 @@ const html = `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400..600&display=swap">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=${V.css}">
 <script>
   document.documentElement.classList.add("js");
   if (new URLSearchParams(location.search).get("for") === "medialab") document.documentElement.classList.add("for-medialab");
 </script>
-<script type="module" src="js/main.js"></script>
+<script type="module" src="js/main.js?v=${V.main}"></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">Skip to content</a>
