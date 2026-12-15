@@ -1,0 +1,63 @@
+{
+  "bakuid-stand": {
+    "w": 670,
+    "h": 1280,
+    "widths": [
+      670
+    ]
+  },
+  "cansat-azerbaijan-satellite": {
+    "w": 322,
+    "h": 392,
+    "widths": [
+      322
+    ]
+  },
+  "cansat-azerbaijan-team": {
+    "w": 1440,
+    "h": 1440,
+    "widths": [
+      720,
+      1440
+    ]
+  },
+  "cansat-global-2": {
+    "w": 1200,
+    "h": 1600,
+    "widths": [
+      600,
+      1200
+    ]
+  },
+  "cansat-global": {
+    "w": 1600,
+    "h": 1124,
+    "widths": [
+      800,
+      1600
+    ]
+  },
+  "inmerge-stand": {
+    "w": 960,
+    "h": 1280,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "seadar-map": {
+    "w": 787,
+    "h": 701,
+    "widths": [
+      787
+    ]
+  },
+  "techrunch-win": {
+    "w": 1600,
+    "h": 738,
+    "widths": [
+      800,
+      1600
+    ]
+  }
+}

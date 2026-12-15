@@ -1,0 +1,520 @@
+{
+  "site": {
+    "name": "Ilhama Novruzova",
+    "url": "https://inovruzova.github.io/",
+    "title": "Ilhama Novruzova — AI engineer and founder",
+    "description": "Ilhama Novruzova is an AI engineer and founder in Baku, Azerbaijan, building AI systems that see: satellite radar, engineering images and documents.",
+    "role": "AI engineer and founder · Baku, Azerbaijan",
+    "tagline": "I build AI systems that see — satellite radar, engineering images, documents — and I want to make them act.",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ilhamanovruzova/" },
+      { "label": "GitHub", "url": "https://github.com/inovruzova" },
+      { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=UhcSvS4AAAAJ&hl=en" }
+    ],
+    "sourceUrl": "https://github.com/inovruzova/inovruzova.github.io"
+  },
+
+  "nav": [
+    { "label": "Work", "href": "#selected-work" },
+    { "label": "Journey", "href": "#journey" },
+    { "label": "SeaDar", "href": "#seadar" },
+    { "label": "Research", "href": "#research" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Industry", "href": "#industry" },
+    { "label": "Talks", "href": "#talks" },
+    { "label": "Honors", "href": "#honors" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+
+  "selectedWork": [
+    {
+      "id": "seadar",
+      "title": "SeaDar",
+      "kicker": "Co-founder & CEO · 2025–now",
+      "why": "Detects oil spills in free Sentinel-1 satellite radar imagery within two hours, with 90% recall on a public benchmark.",
+      "themes": ["Satellite sensing", "Trustworthy alerts"],
+      "groups": ["Space Enabled", "Camera Culture"],
+      "media": { "image": "seadar-map", "alt": "SeaDar interface showing a detected oil slick, highlighted in red, on Sentinel-1 radar imagery of 12 June 2026." },
+      "href": "#seadar"
+    },
+    {
+      "id": "fairness-privacy",
+      "title": "Fairness–privacy auditing",
+      "kicker": "IEEE EuroS&P 2026 · co-first author",
+      "why": "Shows that aggregate metrics hide subgroup disparities, and that underrepresented groups bear a disproportionate privacy risk.",
+      "themes": ["Trustworthy ML", "Privacy"],
+      "groups": ["Camera Culture"],
+      "media": { "illustration": "subgroups" },
+      "href": "#research"
+    },
+    {
+      "id": "cansat",
+      "title": "CanSat model satellite",
+      "kicker": "Team CanStellar · 2023–2024",
+      "why": "1st place at CanSat Azerbaijan 2023 and finalist at the CanSat Competition 2024 in Virginia, USA.",
+      "themes": ["Space hardware", "Sensing"],
+      "groups": ["Space Enabled"],
+      "media": { "image": "cansat-azerbaijan-team", "alt": "Team CanStellar seated around a table with their CanSat, 1st-place trophy and certificates, CanSat Azerbaijan 2023." },
+      "href": "#project-cansat"
+    },
+    {
+      "id": "multimodal",
+      "title": "Multimodal document systems",
+      "kicker": "DDR-RAG · Data-centric NER · 2026",
+      "why": "Question answering over 1,000 drilling reports across text, tables and plots, and a data-centric approach to entity extraction.",
+      "themes": ["Documents & plots", "Data quality"],
+      "groups": ["Multisensory Intelligence"],
+      "media": { "illustration": "router" },
+      "href": "#project-ddr-rag"
+    }
+  ],
+
+  "chapters": [
+    {
+      "id": "roots",
+      "title": "Roots: Nakhchivan",
+      "years": "2010–2021",
+      "text": "High School No. 7, Nakhchivan. University entrance exam score of 682.3/700, the highest in Nakhchivan and in the top 102 nationally (about 0.08%), awarded the Presidential Scholarship.",
+      "facts": [
+        "Rated chess competitions from age 5 to 17; peak FIDE rating 1579.",
+        "3rd place, Azerbaijan Mathematics Olympiad 2019."
+      ]
+    },
+    {
+      "id": "ada",
+      "title": "Trunk: ADA University, Computer Science",
+      "years": "2021–2025",
+      "text": "BSc in Computer Science, CGPA 4.0/4.0, summa cum laude, on the full-tuition Lotfi A. Zadeh Scholarship.",
+      "facts": [
+        "ADA ACM Student Chapter, 2022–2025; Vice Chair from October 2024.",
+        "Computer Science Senator, 2024–2025.",
+        "Web development intern, Özgün Yapı, 2022; content creator, Tenter, 2022.",
+        "Hour of Code 2021; Khan Academy translator, 2022."
+      ]
+    },
+    {
+      "id": "kaist",
+      "title": "A branch abroad: KAIST",
+      "years": "Feb–Jun 2023",
+      "text": "Exchange semester at the KAIST School of Computing on the Global Korea Scholarship.",
+      "facts": []
+    },
+    {
+      "id": "space",
+      "title": "Space branch",
+      "years": "2023–2025",
+      "text": "Team CanStellar won 1st place at CanSat Azerbaijan 2023, exhibited at IAC 2023 in Baku and was a finalist at the CanSat Competition 2024 in Virginia, USA.",
+      "facts": [
+        "Azercosmos Space Mentorship for Women 2025 (10 of 138)."
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research branch",
+      "years": "2023–2026",
+      "text": "From a survey of machine learning in wind power (IEEE AICT 2024) to fairness–privacy auditing of machine learning models (IEEE AICT 2025, first author; IEEE EuroS&P 2026, co-first author).",
+      "facts": [
+        "Best Startup Award, TechFront 2025."
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Industry branch",
+      "years": "2024–now",
+      "text": "Azercell Telecom (2024–2025): process automation, fraud detection and BI pipelines. SOCAR Tech (2025–now): LLM systems, ProcuRAG and computer vision.",
+      "facts": [
+        "Promoted to Middle Deep Learning Specialist at SOCAR Tech, November 2026."
+      ]
+    },
+    {
+      "id": "startups",
+      "title": "Startup branch",
+      "years": "2024–now",
+      "text": "Co-founded VerifAI (2024–2025), a no-code platform for auditing machine learning models, followed by SeaDar (2025–now), satellite oil-spill detection.",
+      "facts": []
+    },
+    {
+      "id": "merge",
+      "title": "The merge",
+      "years": "Now →",
+      "text": "One branch: AI systems that sense the physical world and know when they can be trusted.",
+      "facts": [
+        "Next: graduate research in AI that senses the physical world."
+      ]
+    }
+  ],
+
+  "seadar": {
+    "lede": "Satellite oil-spill detection on free Copernicus Sentinel-1 radar data.",
+    "role": "Co-founder & CEO · December 2025 – present · four-person founding team · pre-incorporation",
+    "story": [
+      "SeaDar detects oil spills in Sentinel-1 synthetic-aperture radar (SAR) imagery by modelling how oil changes the radar signal reflected from the sea surface. Ilhama built the detection system.",
+      "In June 2026, news reported an oil spill on a Caspian beach. SeaDar had already flagged it."
+    ],
+    "metrics": [
+      { "value": "90%", "label": "recall" },
+      { "value": "80%", "label": "precision" },
+      { "value": "0.85", "label": "pixel-level F1" },
+      { "value": "< 2 h", "label": "to alert" }
+    ],
+    "metricsNote": "Measured on the Trujillo et al. (2024) benchmark.",
+    "pipeline": ["Sentinel-1 radar scene", "Detection model", "Slick mask", "Alert in under 2 hours"],
+    "limitation": "The detector currently outputs yes/no masks without a confidence score. The next step is calibrated alerts.",
+    "context": "Open global detectors exist, such as SkyTruth's Cerulean. SeaDar's focus is trust: calibrated, verified alerts, and acting on them.",
+    "roadmap": [
+      { "title": "Detection", "detail": "Pixel-level slick masks from Sentinel-1.", "status": "done" },
+      { "title": "Calibrated alerts", "detail": "A confidence score with every detection.", "status": "next" },
+      { "title": "Source identification", "detail": "Linking a slick to its likely source.", "status": "planned" },
+      { "title": "Drift forecasting", "detail": "Where the slick will move.", "status": "planned" },
+      { "title": "Robotic cleanup", "detail": "Design complete: chemical-free hair mats on a ready-made autonomous vehicle. Prototype in progress.", "status": "planned" }
+    ],
+    "milestones": [
+      { "date": "Dec 2025", "text": "Top 5, National Space Hackathon by Azercosmos, where SeaDar began." },
+      { "date": "2026", "text": "Top 6 of 720+ startups, Road to TechCrunch Startup Battlefield 2026 regional final; the only startup from Azerbaijan; $10K in OpenAI credits." },
+      { "date": "2026", "text": "SOCAR WIN programme, stage 1." },
+      { "date": "2026", "text": "Own booth at the INMerge Innovation Summit." },
+      { "date": "2026", "text": "Stand at BakuID." }
+    ],
+    "gallery": [
+      { "image": "seadar-map", "alt": "SeaDar interface: a detected oil slick highlighted in red over grey Sentinel-1 radar imagery, with a severity legend.", "caption": "Detection overlay in the SeaDar interface, Sentinel-1 imagery of 12 June 2026." },
+      { "image": "techrunch-win", "alt": "TechCrunch article announcing the Central Eurasia 2026 Road to Battlefield winners, with SeaDar listed at number 6 next to the Azerbaijani flag.", "caption": "Road to TechCrunch Startup Battlefield 2026: SeaDar ranked 6th. TechCrunch, 11 September 2026." },
+      { "image": "inmerge-stand", "alt": "Ilhama Novruzova standing at the SeaDar booth at the INMerge Innovation Summit, next to two laptops showing the SeaDar app.", "caption": "SeaDar booth, INMerge Innovation Summit 2026." },
+      { "image": "bakuid-stand", "alt": "Ilhama Novruzova at the SeaDar stand at BakuID, beside a laptop showing the SeaDar website and a printed radar image.", "caption": "SeaDar stand at BakuID." }
+    ]
+  },
+
+  "papers": [
+    {
+      "id": "eurosp26",
+      "title": "Auditing Fairness–Privacy Trade-offs: Subpopulation-Level Effects of Fairness-Enhancing Algorithms",
+      "authors": [
+        { "name": "U. Suleymanov", "equal": true },
+        { "name": "I. Novruzova", "equal": true, "me": true },
+        { "name": "K. Mammadov" },
+        { "name": "N. Hasanova" },
+        { "name": "M. Kantarcioglu" }
+      ],
+      "venue": "IEEE EuroS&P 2026",
+      "role": "Co-first author · presented in Lisbon",
+      "contribution": "Aggregate metrics hide subgroup disparities, and underrepresented groups bear a disproportionate privacy risk that fairness mitigators do not resolve.",
+      "links": [
+        { "label": "DOI", "url": "https://doi.org/10.1109/EuroSP68448.2026.00048" },
+        { "label": "arXiv", "url": "https://arxiv.org/abs/2607.14607" }
+      ],
+      "media": [
+        { "image": "research-eurosp-figure-1", "alt": "Figure from the EuroS&P 2026 paper.", "caption": "Figure from the paper." },
+        { "image": "research-eurosp-lisbon-1", "alt": "Presenting the paper at IEEE EuroS&P 2026 in Lisbon.", "caption": "Presentation at IEEE EuroS&P 2026, Lisbon." }
+      ]
+    },
+    {
+      "id": "procurag",
+      "title": "ProcuRAG: Schema-Aware Multi-Path Retrieval for Procurement Procedures on Open-Source LLMs",
+      "authors": [
+        { "name": "I. Novruzova", "equal": true, "me": true },
+        { "name": "K. Aliyeva", "equal": true },
+        { "name": "M. Aghalarov" }
+      ],
+      "venue": "EACL 2027 Industry Track · under review",
+      "role": "Co-first author · owned the orchestration layer",
+      "contribution": "A production system with a four-mode retrieval router over a knowledge graph and a hybrid index; it outperformed all baselines in an expert-verified evaluation with user surveys and usage metrics, and the paper releases a benchmark.",
+      "links": [],
+      "media": []
+    },
+    {
+      "id": "aict25",
+      "title": "Web-Based Platform for Fairness and Privacy Auditing of Machine Learning Models",
+      "authors": [
+        { "name": "I. Novruzova", "me": true },
+        { "name": "N. Hasanova" },
+        { "name": "K. Mammadov" }
+      ],
+      "venue": "IEEE AICT 2025",
+      "role": "First author · presented in Al Ain, UAE",
+      "contribution": "A no-code web platform that audits machine learning models for fairness, privacy (membership inference attacks) and performance.",
+      "links": [
+        { "label": "IEEE Xplore", "url": "https://ieeexplore.ieee.org/abstract/document/11268553/" }
+      ],
+      "media": [
+        { "image": "research-aict25-alain-1", "alt": "Presenting the paper at IEEE AICT 2025 in Al Ain, UAE.", "caption": "Presentation at IEEE AICT 2025, Al Ain." }
+      ]
+    },
+    {
+      "id": "aict24",
+      "title": "Survey of Machine Learning Applications in Wind Power Implementation: A Comprehensive View",
+      "authors": [
+        { "name": "K. Mammadov" },
+        { "name": "I. Novruzova", "me": true },
+        { "name": "N. Hasanova" },
+        { "name": "S. Mammadov" }
+      ],
+      "venue": "IEEE AICT 2024",
+      "role": "Co-author · presented in Turin",
+      "contribution": "A survey of machine learning applications across wind power implementation.",
+      "links": [],
+      "media": []
+    }
+  ],
+
+  "projects": [
+    {
+      "id": "seadar",
+      "title": "SeaDar",
+      "dates": "Dec 2025 – now",
+      "role": "Co-founder & CEO",
+      "summary": "Satellite oil-spill detection on free Copernicus Sentinel-1 radar data.",
+      "details": [
+        "Built the detection system: 90% recall and 80% precision (pixel-level F1 0.85) on the Trujillo et al. (2024) benchmark; alerts in under 2 hours."
+      ],
+      "tags": ["Satellite radar", "Computer vision"],
+      "more": { "label": "Full SeaDar story", "href": "#seadar" },
+      "media": [ { "image": "seadar-map", "alt": "SeaDar detection overlay on Sentinel-1 radar imagery." } ]
+    },
+    {
+      "id": "verifai",
+      "title": "VerifAI",
+      "dates": "Sep 2024 – Nov 2025",
+      "role": "Co-founder & CEO",
+      "summary": "No-code auditing of machine learning models for fairness, privacy and performance.",
+      "details": [
+        "Audits models for fairness, privacy (membership inference attacks) and performance, without code.",
+        "Best Startup Award, TechFront 2025.",
+        "Platform paper: IEEE AICT 2025, first author."
+      ],
+      "tags": ["Trustworthy ML", "Privacy", "Startup"],
+      "media": [
+        { "image": "verifai-platform-1", "alt": "VerifAI platform: audit results for an uploaded model.", "caption": "VerifAI platform." }
+      ]
+    },
+    {
+      "id": "procurag",
+      "title": "ProcuRAG",
+      "dates": "SOCAR Tech",
+      "role": "Co-first author; owned the orchestration layer",
+      "summary": "Schema-aware multi-path retrieval for procurement procedures on open-source LLMs, running in production.",
+      "details": [
+        "Four-mode retrieval router over a knowledge graph and a hybrid index.",
+        "Owned the orchestration layer, including an abbreviation-extraction step against hallucinations.",
+        "Outperformed all baselines in an expert-verified evaluation with user surveys and usage metrics; the paper releases a benchmark.",
+        "Paper under review at the EACL 2027 Industry Track."
+      ],
+      "tags": ["RAG", "Knowledge graphs", "LLMs"],
+      "media": []
+    },
+    {
+      "id": "ddr-rag",
+      "title": "DDR-RAG",
+      "dates": "Jul 2026",
+      "role": "Extraction, plot reading, agent routing and app",
+      "summary": "Question answering over 1,000 drilling-report PDFs.",
+      "details": [
+        "Extracted tables and text into SQL, including tables split across page breaks.",
+        "Built a deterministic reader for 60 formation-pressure plots.",
+        "Built a ReAct agent that routes each question to Text2SQL, hybrid search (embeddings + BM25) or the plot tool.",
+        "Built a Streamlit app that shows the evidence behind each answer."
+      ],
+      "tags": ["Documents", "Agents", "Text2SQL"],
+      "media": [
+        { "image": "ddr-rag-app-1", "alt": "DDR-RAG Streamlit app showing an answer with its evidence.", "caption": "DDR-RAG app." }
+      ]
+    },
+    {
+      "id": "ner",
+      "title": "Data-centric NER",
+      "dates": "Aug 2026",
+      "role": "Data, labelling policy and models",
+      "summary": "From a noisy 100-record set to 800 licence-vetted records for named-entity recognition.",
+      "details": [
+        "Grew a noisy 100-record set into 800 licence-vetted records with an 8-label schema.",
+        "Annotation-error detection and a 33-rule labelling policy.",
+        "LLM-assisted relabelling: 98.3% span precision on a hand audit.",
+        "Token classifiers reached 0.826 micro-F1."
+      ],
+      "tags": ["NLP", "Data quality"],
+      "media": []
+    },
+    {
+      "id": "art",
+      "title": "Azerbaijani Visual Art Classification",
+      "dates": "Apr–May 2025",
+      "role": "Team leader",
+      "summary": "A 625-image, 7-class dataset of Azerbaijani visual art, largely photographed in Baku museums.",
+      "details": [
+        "Dataset of 625 images in 7 classes, published on Hugging Face.",
+        "Trained ResNet18 across 7 training scenarios; best test accuracy 92.6%."
+      ],
+      "tags": ["Computer vision", "Dataset"],
+      "media": [
+        { "image": "art-dataset-1", "alt": "Grid of images from the Azerbaijani visual art dataset.", "caption": "Images from the dataset." }
+      ]
+    },
+    {
+      "id": "cansat",
+      "title": "CanSat",
+      "dates": "2023–2024",
+      "role": "Team CanStellar",
+      "summary": "A can-sized model satellite with a camera sensor, telemetry, heat shield and parachute.",
+      "details": [
+        "Work covered the camera sensor, telemetry, heat shield and parachute, plus testing and presentations.",
+        "1st place, CanSat Azerbaijan 2023; exhibited at IAC 2023 in Baku.",
+        "Finalist, CanSat Competition 2024, Virginia, USA."
+      ],
+      "tags": ["Space hardware", "Sensors"],
+      "media": [
+        { "image": "cansat-azerbaijan-satellite", "alt": "The CanStellar CanSat: an orange cylindrical model satellite with exposed wiring and a packed orange parachute on top.", "caption": "The CanStellar model satellite." },
+        { "image": "cansat-azerbaijan-team", "alt": "Team CanStellar seated around a table with their CanSat, 1st-place trophy and certificates.", "caption": "1st place, CanSat Azerbaijan 2023." },
+        { "image": "cansat-global-2", "alt": "Team CanStellar holding the ADA University and Azerbaijani flags on a grassy launch field under a blue sky.", "caption": "CanSat Competition 2024, Virginia, USA." },
+        { "image": "cansat-global", "alt": "Team CanStellar holding the Azerbaijani flag on stage during the certificate presentation at the CanSat Competition.", "caption": "Certificate presentation, CanSat Competition 2024." }
+      ]
+    },
+    {
+      "id": "gamma-ray",
+      "title": "Gamma-ray log classifier",
+      "dates": "SOCAR Tech",
+      "role": "Computer vision",
+      "summary": "A well gamma-ray log classifier that automates a months-long manual task.",
+      "details": [
+        "Classifies well gamma-ray logs with 80% accuracy.",
+        "Automates a task that previously took months of manual work."
+      ],
+      "tags": ["Computer vision", "Energy"],
+      "media": []
+    }
+  ],
+
+  "industry": [
+    {
+      "org": "SOCAR Tech",
+      "note": "A SOCAR and IBM initiative",
+      "roles": [
+        { "title": "Middle Deep Learning Specialist", "dates": "Nov 2026 – now" },
+        { "title": "Junior Deep Learning Specialist", "dates": "Aug 2025 – Nov 2026" }
+      ],
+      "points": [
+        "Built 5 on-premises and cloud RAG and Text2SQL chatbots: 9+/10 user satisfaction and up to 300× faster answers.",
+        "ProcuRAG: schema-aware multi-path retrieval for procurement procedures, in production.",
+        "2 computer-vision projects: an 80%-accurate well gamma-ray log classifier that automates a months-long manual task, and engineering diagram reading.",
+        "LLMOps with Langfuse.",
+        "Lead organiser of Caspian AI Friday Sessions: her efficiency talk won run 1; she ran run 2 (website, about 10 sessions, prizes)."
+      ]
+    },
+    {
+      "org": "Azercell Telecom",
+      "note": "",
+      "roles": [
+        { "title": "Junior BI Specialist", "dates": "Oct 2024 – May 2025" },
+        { "title": "Data Analyst Intern", "dates": "Jun – Sep 2024" }
+      ],
+      "points": [
+        "Introduced robotic process automation: about 5 automations saving 2–3 hours a day.",
+        "Built the first machine learning fraud model: 0.94 macro F1.",
+        "Built Python reporting pipelines in Airflow, adopted by colleagues she trained."
+      ]
+    }
+  ],
+
+  "talks": [
+    {
+      "date": "28 Dec 2025",
+      "kind": "Invited talk",
+      "event": "TechBrains 2025, AIM, Azerbaijan Innovation Center",
+      "title": "Building Chatbots That Reason: Knowledge Graphs, GraphRAG, and LLMOps in Production",
+      "image": "talks-techbrains-1"
+    },
+    {
+      "date": "30 Aug 2025",
+      "kind": "Talk",
+      "event": "Women Techmakers Baku & GDG Baku, at UFAZ",
+      "title": "Privacy Leaks, Bias Mitigators, and Why ML Auditing Matters?",
+      "image": "talks-wtm-1"
+    },
+    {
+      "date": "2024",
+      "kind": "Panellist",
+      "event": "Azerbaijani Women in Science Forum 2024",
+      "title": "",
+      "image": ""
+    },
+    {
+      "date": "Dec 2023",
+      "kind": "Talk, in Azerbaijani",
+      "event": "Elachi programme, TEDx-format event",
+      "title": "Finding harmony in chaos: entropy and adapting to uncertainty",
+      "image": "talks-elachi-1"
+    }
+  ],
+
+  "community": [
+    {
+      "title": "ADA ACM Student Chapter",
+      "dates": "2022–2025 · Vice Chair from Oct 2024",
+      "text": "25+ events, with attendance growing from about 10 to 50–150; Best Club of the Month twice; featured in ACM and ACM-W newsletters; World Space Week events with Azercosmos."
+    },
+    {
+      "title": "Caspian AI Friday Sessions",
+      "dates": "2026",
+      "text": "Lead organiser: website, about 10 sessions and prizes."
+    },
+    {
+      "title": "AWiS Summer Camp mentor",
+      "dates": "2024",
+      "text": "Mentored two schoolgirls from rural regions; both now study engineering, and one co-developed a device that turns captured CO₂ into dry ice."
+    },
+    {
+      "title": "ASIIN student expert",
+      "dates": "2023, 2025",
+      "text": "Panels at Sumgait State University (2023) and Baku Higher Oil School (2025), with professors from German universities."
+    },
+    {
+      "title": "Hour of Code",
+      "dates": "2021",
+      "text": "About 30 students, of whom only 10–20% were girls."
+    },
+    {
+      "title": "Khan Academy translator",
+      "dates": "2022",
+      "text": "Translated 20 computing videos."
+    }
+  ],
+
+  "honors": [
+    {
+      "group": "Scholarships",
+      "items": [
+        { "year": "2021–2025", "text": "Presidential Scholarship, kept for all four years" },
+        { "year": "", "text": "Lotfi A. Zadeh Scholarship, full tuition, ADA University" },
+        { "year": "2023", "text": "Global Korea Scholarship, KAIST exchange" },
+        { "year": "2023–2024", "text": "“Elachi” Scholarship, PASHA" },
+        { "year": "2025", "text": "Space Mentorship for Women, Azercosmos (10 of 138)" }
+      ]
+    },
+    {
+      "group": "Awards and competitions",
+      "items": [
+        { "year": "2026", "text": "Top 6 of 720+, Road to TechCrunch Startup Battlefield 2026 regional final (SeaDar)" },
+        { "year": "2025", "text": "Best Startup Award, TechFront 2025 (VerifAI)" },
+        { "year": "2025", "text": "Top 5, National Space Hackathon by Azercosmos (SeaDar)" },
+        { "year": "2024", "text": "Finalist, CanSat Competition 2024, Virginia, USA" },
+        { "year": "2023", "text": "1st place, CanSat Azerbaijan 2023" },
+        { "year": "2023", "text": "2nd place, Haji Zeynalabdin Taghiyev Awards" },
+        { "year": "", "text": "Hackathon finalist ×5: National Space, PASHA 4.0, USG APEX, PASHA Insurance, UFAZ" },
+        { "year": "2019", "text": "3rd place, Azerbaijan Mathematics Olympiad" }
+      ]
+    }
+  ],
+
+  "about": {
+    "bio": "Ilhama Novruzova is an AI engineer and founder based in Baku, Azerbaijan. She is a Middle Deep Learning Specialist at SOCAR Tech, where she builds retrieval-augmented LLM systems and computer-vision tools, and co-founder and CEO of SeaDar, which detects oil spills in Sentinel-1 satellite radar imagery. Her research covers fairness–privacy auditing of machine learning models (IEEE EuroS&P 2026). She holds a BSc in Computer Science from ADA University (CGPA 4.0/4.0, summa cum laude) and studied at KAIST on exchange.",
+    "photo": { "image": "about-portrait-1", "alt": "Portrait of Ilhama Novruzova." },
+    "languages": [
+      "Azerbaijani (native)",
+      "English (fluent, IELTS 8.5)",
+      "Turkish (conversational)",
+      "German (beginner)"
+    ],
+    "skills": [
+      "Python", "PyTorch", "Java", "C", "SQL", "Docker", "Arduino",
+      "Computer vision", "RAG / GraphRAG", "LangGraph", "Neo4j",
+      "Hybrid search", "Text2SQL", "Langfuse", "Airflow"
+    ]
+  }
+}
