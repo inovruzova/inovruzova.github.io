@@ -33,6 +33,50 @@ openFromHash();
 // Keep the "for" flag when people follow in-page links, so chips stay consistent.
 // (Hash links keep the query string by default; nothing else needed.)
 
+// ---------- animation preference ("Skip animation") ----------
+const root = document.documentElement;
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (reduced) root.classList.add("reduced");
+const toggles = [...document.querySelectorAll(".anim-toggle")];
+function setAnim(off) {
+  root.classList.toggle("anim-off", off);
+  toggles.forEach((b) => {
+    b.setAttribute("aria-pressed", String(off));
+    b.textContent = off ? "Play animation" : "Skip animation";
+  });
+  document.dispatchEvent(new CustomEvent("animpref", { detail: { off } }));
+}
+toggles.forEach((b) => b.addEventListener("click", () => setAnim(!root.classList.contains("anim-off"))));
+
+// ---------- 3D tree: loaded only when the Journey section comes near ----------
+const stage = document.querySelector(".journey__stage");
+const webgl = (() => {
+  try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch { return false; }
+})();
+const lowPower = navigator.connection?.saveData === true
+  || (navigator.deviceMemory && navigator.deviceMemory <= 2)
+  || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2);
+if (stage && webgl && !lowPower && "IntersectionObserver" in window) {
+  root.classList.add("has-tree");
+  const io = new IntersectionObserver(async ([entry]) => {
+    if (!entry.isIntersecting) return;
+    io.disconnect();
+    try {
+      const { initTree } = await import("./tree.js");
+      initTree({
+        stage,
+        chapters: [...document.querySelectorAll(".chapter")],
+        data: JSON.parse(document.getElementById("tree-data").textContent),
+        reduced,
+      });
+    } catch (err) {
+      console.error(err);
+      root.classList.remove("has-tree"); // fall back to the plain timeline
+    }
+  }, { rootMargin: "900px 0px" });
+  io.observe(stage);
+}
+
 // ---------- highlight the current section in the nav ----------
 const links = [...document.querySelectorAll(".site-nav a[href^='#']")];
 const byId = new Map(links.map((a) => [a.getAttribute("href").slice(1), a]));

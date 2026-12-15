@@ -106,7 +106,7 @@ h4 { font-size: 1.125rem; }
 p { margin: 0 0 1em; max-width: 66ch; }
 
 .wrap { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
-.band { padding-block: clamp(4rem, 9vw, 7.5rem); position: relative; }
+.band { padding-block: clamp(4rem, 9vw, 7.5rem); position: relative; color: var(--text); }
 
 .visually-hidden {
   position: absolute !important; width: 1px; height: 1px; overflow: hidden;
@@ -286,6 +286,73 @@ p { margin: 0 0 1em; max-width: 66ch; }
   .chapter__years { text-align: left; padding: 0; margin-bottom: 0.25rem; }
   .chapter__n { display: inline; font-size: 1.1rem; margin-right: 0.4rem; }
   .chapter__body { padding-left: 0; }
+}
+
+/* ---------- 3D tree (enabled by js/main.js when WebGL is available) ---------- */
+.journey__stage { display: none; }
+.chess-fallback { display: block; width: 84px; height: auto; margin-top: 1rem; }
+.chess-fallback__knight { fill: var(--teal); }
+.chess-fallback__board { fill: var(--indigo); }
+.anim-toggle { display: none; }
+.has-tree:not(.reduced) .anim-toggle { display: inline-flex; }
+.hero__skip {
+  margin-top: 1.25rem; padding: 0.35rem 0; min-height: 44px; align-items: center;
+  background: none; border: 0; color: var(--muted); font: inherit; font-size: 0.92rem;
+  text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer;
+}
+.hero__skip:hover { color: var(--text); }
+
+.has-tree .chess-fallback { display: none; }
+.has-tree .journey { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); }
+.has-tree .journey__stage {
+  display: block; position: sticky; top: var(--header-h); align-self: start;
+  height: calc(100vh - var(--header-h)); height: calc(100svh - var(--header-h));
+  overflow: hidden; overflow: clip;
+  background: radial-gradient(60% 45% at 50% 88%, color-mix(in srgb, var(--teal) 22%, transparent), transparent 70%);
+}
+.tree-canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.8s ease; }
+.journey__stage.is-ready .tree-canvas { opacity: 1; }
+.tree-leaves { position: absolute; inset: 0; pointer-events: none; }
+.tree-leaf {
+  position: absolute; left: 0; top: 0; width: 28px; height: 28px; margin: -14px 0 0 -14px;
+  border-radius: 50%; pointer-events: auto; visibility: hidden;
+}
+.tree-leaf.is-grown { visibility: visible; }
+.tree-leaf:hover, .tree-leaf:focus-visible { outline: 2px solid var(--orange); outline-offset: 1px; }
+.tree-tip {
+  position: absolute; left: 0; top: 0; z-index: 2; margin: 0; max-width: 240px; pointer-events: none;
+  padding: 0.45rem 0.7rem; border-radius: 8px; font-size: 0.85rem; line-height: 1.35;
+  background: var(--text); color: var(--bg); box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+}
+.tree-label {
+  position: absolute; left: 0; top: 0; margin: 0; width: 18rem; margin-left: -9rem; text-align: center;
+  font-family: var(--font-display); font-size: 1.05rem; line-height: 1.3; color: var(--text);
+  translate: 0 calc(-100% - 22px); opacity: 0; transition: opacity 0.6s ease; pointer-events: none;
+}
+.tree-label.is-shown { opacity: 1; }
+.tree-skip {
+  position: absolute; right: 0.5rem; bottom: 0.75rem; z-index: 2; align-items: center; min-height: 40px;
+  padding: 0 0.9rem; border-radius: 999px; border: 1px solid var(--line); background: var(--bg);
+  color: var(--muted); font: inherit; font-size: 0.85rem; cursor: pointer;
+}
+.tree-skip:hover { color: var(--text); border-color: var(--text); }
+
+.has-tree .chapters { padding-block: 18vh 30vh; }
+.has-tree .chapters::before, .has-tree .chapter::before { display: none; }
+.has-tree .chapter { grid-template-columns: 1fr; align-content: center; min-height: 52vh; padding: 0 0 0 1.25rem; border-left: 3px solid var(--line); transition: border-color 0.3s ease; }
+.has-tree .chapter.is-active { border-left-color: var(--orange); }
+.has-tree .chapter__years { text-align: left; padding: 0; margin-bottom: 0.3rem; }
+.has-tree .chapter__n { display: inline; font-size: 1.1rem; margin-right: 0.4rem; }
+.has-tree .chapter__body { padding-left: 0; }
+
+@media (max-width: 899px) {
+  .has-tree .journey { grid-template-columns: 1fr; gap: 0; }
+  .has-tree .journey__stage {
+    height: 46vh; height: 46svh; z-index: 3; margin-inline: calc(-1 * clamp(1rem, 4vw, 2.5rem));
+    background-color: var(--bg); border-bottom: 1px solid var(--line);
+  }
+  .has-tree .chapters { padding-block: 4vh 20vh; }
+  .has-tree .chapter { min-height: 48vh; padding-top: 1.5rem; }
 }
 
 /* ---------- SeaDar ---------- */

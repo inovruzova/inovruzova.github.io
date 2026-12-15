@@ -502,6 +502,40 @@
     }
   ],
 
+  "tree": {
+    "mergeLabel": "AI that senses the physical world and knows when it can be trusted",
+    "milestones": [
+      { "chapter": "roots", "kind": "fruit", "label": "Chess, peak FIDE rating 1579", "href": "#chapter-roots" },
+      { "chapter": "roots", "kind": "fruit", "label": "3rd place, Azerbaijan Mathematics Olympiad 2019", "href": "#chapter-roots" },
+      { "chapter": "roots", "kind": "fruit", "label": "Entrance exam 682.3/700, Presidential Scholarship", "href": "#chapter-roots" },
+      { "chapter": "ada", "kind": "fruit", "label": "BSc Computer Science, CGPA 4.0/4.0, summa cum laude", "href": "#chapter-ada" },
+      { "chapter": "ada", "kind": "flower", "label": "Hour of Code 2021", "href": "#talks" },
+      { "chapter": "ada", "kind": "flower", "label": "Khan Academy translator, 2022", "href": "#talks" },
+      { "chapter": "ada", "kind": "flower", "label": "ADA ACM Student Chapter, Vice Chair", "href": "#talks" },
+      { "chapter": "ada", "kind": "flower", "label": "Talk, Elachi programme, 2023", "href": "#talks" },
+      { "chapter": "ada", "kind": "flower", "label": "ASIIN student expert, 2023 and 2025", "href": "#talks" },
+      { "chapter": "kaist", "kind": "fruit", "label": "KAIST exchange, Global Korea Scholarship", "href": "#chapter-kaist" },
+      { "chapter": "space", "kind": "fruit", "label": "1st place, CanSat Azerbaijan 2023", "href": "#project-cansat" },
+      { "chapter": "space", "kind": "fruit", "label": "Finalist, CanSat Competition 2024", "href": "#project-cansat" },
+      { "chapter": "space", "kind": "flower", "label": "AWiS Summer Camp mentor, 2024", "href": "#talks" },
+      { "chapter": "space", "kind": "fruit", "label": "Space Mentorship for Women, 2025", "href": "#honors" },
+      { "chapter": "research", "kind": "fruit", "label": "Wind power survey, IEEE AICT 2024", "href": "#paper-aict24" },
+      { "chapter": "research", "kind": "flower", "label": "Panellist, Women in Science Forum 2024", "href": "#talks" },
+      { "chapter": "research", "kind": "fruit", "label": "Auditing platform, IEEE AICT 2025", "href": "#paper-aict25" },
+      { "chapter": "research", "kind": "flower", "label": "Talk, Women Techmakers & GDG Baku, 2025", "href": "#talks" },
+      { "chapter": "research", "kind": "fruit", "label": "Fairness–privacy trade-offs, IEEE EuroS&P 2026", "href": "#paper-eurosp26" },
+      { "chapter": "industry", "kind": "fruit", "label": "Fraud model, Azercell, 0.94 macro F1", "href": "#industry" },
+      { "chapter": "industry", "kind": "fruit", "label": "RAG and Text2SQL chatbots, SOCAR Tech", "href": "#industry" },
+      { "chapter": "industry", "kind": "flower", "label": "Invited talk, TechBrains 2025", "href": "#talks" },
+      { "chapter": "industry", "kind": "fruit", "label": "ProcuRAG", "href": "#paper-procurag" },
+      { "chapter": "industry", "kind": "fruit", "label": "Gamma-ray log classifier", "href": "#project-gamma-ray" },
+      { "chapter": "industry", "kind": "flower", "label": "Caspian AI Friday Sessions, 2026", "href": "#talks" },
+      { "chapter": "startups", "kind": "fruit", "label": "VerifAI, Best Startup Award, TechFront 2025", "href": "#project-verifai" },
+      { "chapter": "startups", "kind": "fruit", "label": "SeaDar, satellite oil-spill detection", "href": "#seadar" },
+      { "chapter": "startups", "kind": "fruit", "label": "SeaDar, Top 6 of 720+, Road to TechCrunch Battlefield", "href": "#seadar" }
+    ]
+  },
+
   "about": {
     "bio": "Ilhama Novruzova is an AI engineer and founder based in Baku, Azerbaijan. She is a Middle Deep Learning Specialist at SOCAR Tech, where she builds retrieval-augmented LLM systems and computer-vision tools, and co-founder and CEO of SeaDar, which detects oil spills in Sentinel-1 satellite radar imagery. Her research covers fairness–privacy auditing of machine learning models (IEEE EuroS&P 2026). She holds a BSc in Computer Science from ADA University (CGPA 4.0/4.0, summa cum laude) and studied at KAIST on exchange.",
     "photo": { "image": "about-portrait-1", "alt": "Portrait of Ilhama Novruzova." },

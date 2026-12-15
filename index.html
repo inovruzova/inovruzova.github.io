@@ -53,6 +53,7 @@
         <a class="btn btn--accent" href="#selected-work">Selected work</a>
         <a class="btn btn--ghost" href="#journey">My journey</a>
       </div>
+      <button class="anim-toggle hero__skip" type="button" aria-pressed="false">Skip animation</button>
     </div>
     <div class="hero__art" aria-hidden="true">
       <svg class="seedling" viewBox="0 0 400 420" focusable="false">
@@ -171,6 +172,14 @@
     <h2 id="journey-title">Journey</h2>
     <p class="lede">One trunk that branched as the fields changed: chess, mathematics, computer science, then research, industry and startups.</p>
   </header>
+    <div class="journey">
+    <div class="journey__stage" aria-label="Interactive tree of milestones">
+      <button class="tree-skip anim-toggle" type="button" aria-pressed="false">Skip animation</button>
+      <canvas class="tree-canvas" aria-hidden="true"></canvas>
+      <div class="tree-leaves" aria-label="Milestones on the tree"></div>
+      <p class="tree-label" aria-hidden="true"></p>
+      <p class="tree-tip" role="tooltip" hidden></p>
+    </div>
     <ol class="chapters">
       
       <li class="chapter" id="chapter-roots">
@@ -179,6 +188,10 @@
           <h3>Roots: Nakhchivan</h3>
           <p>High School No. 7, Nakhchivan. University entrance exam score of 682.3/700, the highest in Nakhchivan and in the top 102 nationally (about 0.08%), awarded the Presidential Scholarship.</p>
           <ul class="facts"><li>Rated chess competitions from age 5 to 17; peak FIDE rating 1579.</li><li>3rd place, Azerbaijan Mathematics Olympiad 2019.</li></ul>
+          <svg class="chess-fallback" viewBox="0 0 120 190" aria-hidden="true" focusable="false">
+  <rect x="4" y="168" width="112" height="14" rx="3" class="chess-fallback__board"/>
+  <path class="chess-fallback__knight" d="M15.0 168.0L105.0 168.0L105.0 156.0L92.0 148.0L90.0 132.0L100.0 96.0L97.0 64.0L86.0 38.0L70.0 22.0L64.0 8.0L55.0 23.0L34.0 35.0L12.0 62.0L8.0 75.0L22.0 82.0L47.0 78.0L38.0 108.0L29.0 132.0L27.0 148.0L15.0 156.0Z"/>
+</svg>
         </div>
       </li>
       <li class="chapter" id="chapter-ada">
@@ -187,6 +200,7 @@
           <h3>Trunk: ADA University, Computer Science</h3>
           <p>BSc in Computer Science, CGPA 4.0/4.0, summa cum laude, on the full-tuition Lotfi A. Zadeh Scholarship.</p>
           <ul class="facts"><li>ADA ACM Student Chapter, 2022–2025; Vice Chair from October 2024.</li><li>Computer Science Senator, 2024–2025.</li><li>Web development intern, Özgün Yapı, 2022; content creator, Tenter, 2022.</li><li>Hour of Code 2021; Khan Academy translator, 2022.</li></ul>
+          
         </div>
       </li>
       <li class="chapter" id="chapter-kaist">
@@ -194,6 +208,7 @@
         <div class="chapter__body">
           <h3>A branch abroad: KAIST</h3>
           <p>Exchange semester at the KAIST School of Computing on the Global Korea Scholarship.</p>
+          
           
         </div>
       </li>
@@ -203,6 +218,7 @@
           <h3>Space branch</h3>
           <p>Team CanStellar won 1st place at CanSat Azerbaijan 2023, exhibited at IAC 2023 in Baku and was a finalist at the CanSat Competition 2024 in Virginia, USA.</p>
           <ul class="facts"><li>Azercosmos Space Mentorship for Women 2025 (10 of 138).</li></ul>
+          
         </div>
       </li>
       <li class="chapter" id="chapter-research">
@@ -211,6 +227,7 @@
           <h3>Research branch</h3>
           <p>From a survey of machine learning in wind power (IEEE AICT 2024) to fairness–privacy auditing of machine learning models (IEEE AICT 2025, first author; IEEE EuroS&amp;P 2026, co-first author).</p>
           <ul class="facts"><li>Best Startup Award, TechFront 2025.</li></ul>
+          
         </div>
       </li>
       <li class="chapter" id="chapter-industry">
@@ -219,6 +236,7 @@
           <h3>Industry branch</h3>
           <p>Azercell Telecom (2024–2025): process automation, fraud detection and BI pipelines. SOCAR Tech (2025–now): LLM systems, ProcuRAG and computer vision.</p>
           <ul class="facts"><li>Promoted to Middle Deep Learning Specialist at SOCAR Tech, November 2026.</li></ul>
+          
         </div>
       </li>
       <li class="chapter" id="chapter-startups">
@@ -226,6 +244,7 @@
         <div class="chapter__body">
           <h3>Startup branch</h3>
           <p>Co-founded VerifAI (2024–2025), a no-code platform for auditing machine learning models, followed by SeaDar (2025–now), satellite oil-spill detection.</p>
+          
           
         </div>
       </li>
@@ -235,10 +254,13 @@
           <h3>The merge</h3>
           <p>One branch: AI systems that sense the physical world and know when they can be trusted.</p>
           <ul class="facts"><li>Next: graduate research in AI that senses the physical world.</li></ul>
+          
         </div>
       </li>
     </ol>
+    </div>
   </div>
+  <script type="application/json" id="tree-data">{"mergeLabel":"AI that senses the physical world and knows when it can be trusted","milestones":[{"chapter":"roots","kind":"fruit","label":"Chess, peak FIDE rating 1579","href":"#chapter-roots"},{"chapter":"roots","kind":"fruit","label":"3rd place, Azerbaijan Mathematics Olympiad 2019","href":"#chapter-roots"},{"chapter":"roots","kind":"fruit","label":"Entrance exam 682.3/700, Presidential Scholarship","href":"#chapter-roots"},{"chapter":"ada","kind":"fruit","label":"BSc Computer Science, CGPA 4.0/4.0, summa cum laude","href":"#chapter-ada"},{"chapter":"ada","kind":"flower","label":"Hour of Code 2021","href":"#talks"},{"chapter":"ada","kind":"flower","label":"Khan Academy translator, 2022","href":"#talks"},{"chapter":"ada","kind":"flower","label":"ADA ACM Student Chapter, Vice Chair","href":"#talks"},{"chapter":"ada","kind":"flower","label":"Talk, Elachi programme, 2023","href":"#talks"},{"chapter":"ada","kind":"flower","label":"ASIIN student expert, 2023 and 2025","href":"#talks"},{"chapter":"kaist","kind":"fruit","label":"KAIST exchange, Global Korea Scholarship","href":"#chapter-kaist"},{"chapter":"space","kind":"fruit","label":"1st place, CanSat Azerbaijan 2023","href":"#project-cansat"},{"chapter":"space","kind":"fruit","label":"Finalist, CanSat Competition 2024","href":"#project-cansat"},{"chapter":"space","kind":"flower","label":"AWiS Summer Camp mentor, 2024","href":"#talks"},{"chapter":"space","kind":"fruit","label":"Space Mentorship for Women, 2025","href":"#honors"},{"chapter":"research","kind":"fruit","label":"Wind power survey, IEEE AICT 2024","href":"#paper-aict24"},{"chapter":"research","kind":"flower","label":"Panellist, Women in Science Forum 2024","href":"#talks"},{"chapter":"research","kind":"fruit","label":"Auditing platform, IEEE AICT 2025","href":"#paper-aict25"},{"chapter":"research","kind":"flower","label":"Talk, Women Techmakers & GDG Baku, 2025","href":"#talks"},{"chapter":"research","kind":"fruit","label":"Fairness–privacy trade-offs, IEEE EuroS&P 2026","href":"#paper-eurosp26"},{"chapter":"industry","kind":"fruit","label":"Fraud model, Azercell, 0.94 macro F1","href":"#industry"},{"chapter":"industry","kind":"fruit","label":"RAG and Text2SQL chatbots, SOCAR Tech","href":"#industry"},{"chapter":"industry","kind":"flower","label":"Invited talk, TechBrains 2025","href":"#talks"},{"chapter":"industry","kind":"fruit","label":"ProcuRAG","href":"#paper-procurag"},{"chapter":"industry","kind":"fruit","label":"Gamma-ray log classifier","href":"#project-gamma-ray"},{"chapter":"industry","kind":"flower","label":"Caspian AI Friday Sessions, 2026","href":"#talks"},{"chapter":"startups","kind":"fruit","label":"VerifAI, Best Startup Award, TechFront 2025","href":"#project-verifai"},{"chapter":"startups","kind":"fruit","label":"SeaDar, satellite oil-spill detection","href":"#seadar"},{"chapter":"startups","kind":"fruit","label":"SeaDar, Top 6 of 720+, Road to TechCrunch Battlefield","href":"#seadar"}]}</script>
 </section>
 
 <section id="seadar" class="band band--sea" aria-labelledby="seadar-title">

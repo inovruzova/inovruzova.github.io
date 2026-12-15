@@ -145,6 +145,7 @@ const hero = `
         <a class="btn btn--accent" href="#selected-work">Selected work</a>
         <a class="btn btn--ghost" href="#journey">My journey</a>
       </div>
+      <button class="anim-toggle hero__skip" type="button" aria-pressed="false">Skip animation</button>
     </div>
     <div class="hero__art" aria-hidden="true">
       <svg class="seedling" viewBox="0 0 400 420" focusable="false">
@@ -194,10 +195,29 @@ const selectedWork = `
   </div>
 </section>`;
 
+// Static knight (same outline as the 3D piece) shown when the 3D tree is not running.
+const KNIGHT = [[-0.45, 0], [0.45, 0], [0.45, 0.12], [0.32, 0.2], [0.3, 0.36], [0.4, 0.72], [0.37, 1.04], [0.26, 1.3],
+  [0.1, 1.46], [0.04, 1.6], [-0.05, 1.45], [-0.26, 1.33], [-0.48, 1.06], [-0.52, 0.93], [-0.38, 0.86],
+  [-0.13, 0.9], [-0.22, 0.6], [-0.31, 0.36], [-0.33, 0.2], [-0.45, 0.12]];
+const knightSvg = `<svg class="chess-fallback" viewBox="0 0 120 190" aria-hidden="true" focusable="false">
+  <rect x="4" y="168" width="112" height="14" rx="3" class="chess-fallback__board"/>
+  <path class="chess-fallback__knight" d="M${KNIGHT.map(([x, y]) => `${(60 + x * 100).toFixed(1)} ${(168 - y * 100).toFixed(1)}`).join("L")}Z"/>
+</svg>`;
+
+const treeData = JSON.stringify({ mergeLabel: C.tree.mergeLabel, milestones: C.tree.milestones }).replace(/</g, "\\u003c");
+
 const journey = `
 <section id="journey" class="band band--night" aria-labelledby="journey-title">
   <div class="wrap">
     ${sectionHead("Journey", "One trunk that branched as the fields changed: chess, mathematics, computer science, then research, industry and startups.", "journey")}
+    <div class="journey">
+    <div class="journey__stage" aria-label="Interactive tree of milestones">
+      <button class="tree-skip anim-toggle" type="button" aria-pressed="false">Skip animation</button>
+      <canvas class="tree-canvas" aria-hidden="true"></canvas>
+      <div class="tree-leaves" aria-label="Milestones on the tree"></div>
+      <p class="tree-label" aria-hidden="true"></p>
+      <p class="tree-tip" role="tooltip" hidden></p>
+    </div>
     <ol class="chapters">
       ${C.chapters
         .map(
@@ -208,12 +228,15 @@ const journey = `
           <h3>${esc(c.title)}</h3>
           <p>${esc(c.text)}</p>
           ${list(c.facts, (f) => `<li>${esc(f)}</li>`, "facts")}
+          ${c.id === "roots" ? knightSvg : ""}
         </div>
       </li>`
         )
         .join("")}
     </ol>
+    </div>
   </div>
+  <script type="application/json" id="tree-data">${treeData}</script>
 </section>`;
 
 const sd = C.seadar;
